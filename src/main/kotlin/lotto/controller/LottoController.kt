@@ -15,6 +15,7 @@ class LottoController {
 	
 	fun run() {
 		val lottos = purchaseLottos()
+		OutputView.printPurchasedLottos(lottos)
 		
 		
 		
