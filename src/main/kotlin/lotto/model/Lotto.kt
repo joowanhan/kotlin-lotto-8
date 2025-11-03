@@ -27,6 +27,6 @@ class Lotto(private val numbers: List<Int>) {
 	}
 	
 	fun getSortedNumbers(): List<Int> = numbers.sorted()
-
-    // TODO: 추가 기능 구현
+	
+	fun contains(number: Int): Boolean = numbers.contains(number)
 }
