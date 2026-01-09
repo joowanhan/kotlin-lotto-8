@@ -19,6 +19,7 @@
         - [x] 오류 메시지 출력 함수
 - [ ] Controller
     - [x] LottoController
+        - [x] **retry (generic)**
 - [ ] Enums
     - [x] Wins (Enum Class)
         - 1등, 2등, ...
