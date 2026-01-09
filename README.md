@@ -24,4 +24,5 @@
     - [x] Wins (Enum Class)
         - 1등, 2등, ...
 - [ ] Test
-    - [ ] 
+    - [ ] LottoTest
+        - [ ] 

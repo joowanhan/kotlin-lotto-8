@@ -27,7 +27,6 @@ class Lotto(private val numbers: List<Int>) {
 				Wins.FIRST to 0, Wins.SECOND to 0, Wins.THIRD to 0, Wins.FOURTH to 0, Wins.FIFTH to 0
 			)
 			lottos.forEach { lotto ->
-				
 				when (lotto.get().intersect(winNumbers).size) {
 					3 -> winnings.merge(Wins.FIFTH, 1, Int::plus)
 					4 -> winnings.merge(Wins.FOURTH, 1, Int::plus)
@@ -38,9 +37,7 @@ class Lotto(private val numbers: List<Int>) {
 					}
 					
 					6 -> winnings.merge(Wins.FIRST, 1, Int::plus)
-					
 				}
-				
 			}
 			return winnings.toSortedMap()
 		}
