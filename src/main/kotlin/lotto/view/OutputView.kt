@@ -19,15 +19,6 @@ object OutputView {
 		}
 	}
 	
-	fun printWinNumbersMessage() {
-		println(WINNING_NUMBER_MESSAGE)
-	}
-	
-	fun printBonusNumberMessage() {
-		println(BONUS_NUMBER_MESSAGE)
-		
-	}
-	
 	fun printStats(winStats: SortedMap<Wins, Int>, totalReturn: Double) {
 		println(STAT_PREFIX)
 		winStats.forEach { (key, value) ->
