@@ -4,6 +4,7 @@
 
 - [ ] Model
   - [ ] Lotto 
+    - [x] 로또 번호 가져오기
 - [ ] View
   - [ ] InputView
   - [ ] OutputView
