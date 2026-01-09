@@ -12,6 +12,9 @@
     - [x] 보너스 번호 입력
     - [ ] 예외 처리 코드들 리팩토링 하기
   - [ ] OutputView
+    - [x] 구매 갯수 출력
+    - [x] 당첨번호 입력 메시지 출력
+    - [x] 보너스번호 입력 메시지 출력 
 - [ ] Controller
   - [ ] LottoController
 - [ ] Enums
