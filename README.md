@@ -19,7 +19,7 @@
         - [x] 보너스번호 입력 메시지 출력
         - [x] 당첨 통계 출력
 - [ ] Controller
-    - [ ] LottoController
+    - [x] LottoController
 - [ ] Enums
     - [x] Wins (Enum Class)
         - 1등, 2등, ...
