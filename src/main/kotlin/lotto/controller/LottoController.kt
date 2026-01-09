@@ -21,7 +21,7 @@ class LottoController {
 		OutputView.printBonusNumberMessage()
 		val bonusNumber = InputView.readBonusNumber(winNumbers)
 		val winStats = Lotto.getStats(lottos, winNumbers, bonusNumber)
-		val totalReturn = Lotto.getTotalReturn(winStats)
+		val totalReturn = Lotto.getTotalReturn(winStats, amount)
 		OutputView.printStats(winStats, totalReturn)
 	}
 }

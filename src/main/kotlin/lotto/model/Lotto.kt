@@ -39,15 +39,14 @@ class Lotto(private val numbers: List<Int>) { init {
 			return winnings.toSortedMap()
 		}
 		
-		fun getTotalReturn(winStats: SortedMap<Wins, Int>): Double {
+		fun getTotalReturn(winStats: SortedMap<Wins, Int>, amount: Int): Double {
 			var totalPrize = 0
 			winStats.forEach { (key, value) ->
 				totalPrize += key.prize * value
 			}
 			if (totalPrize == 0) return 0.0 // 총 당첨금액이 0원이면 0/0 -> NaN 발생 하므로 따로 분리
-			val amount = winStats.values.sum() * 1000
-			val totalReturn = totalPrize.toDouble() / amount
-			println(round(totalReturn * 10) / 10)
+			val amountPrize = amount * 1000
+			val totalReturn = (totalPrize.toDouble() / amountPrize) * 100 // 백분율을 위해 100을 곱함
 			return round(totalReturn * 10) / 10 // 소수점 둘째자리에서 반올림
 		}
 		
