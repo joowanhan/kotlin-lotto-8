@@ -21,7 +21,7 @@
 - [ ] Controller
     - [ ] LottoController
 - [ ] Enums
-    - [ ] Win (Enum Class)
+    - [x] Wins (Enum Class)
         - 1등, 2등, ...
 - [ ] Test
     - [ ] 
