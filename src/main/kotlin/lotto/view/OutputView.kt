@@ -6,12 +6,10 @@ import java.util.SortedMap
 
 object OutputView {
 	
-	const val BUY_MESSAGE = "구입금액을 입력해 주세요."
-	const val WINNING_NUMBER_MESSAGE = "당첨 번호를 입력해 주세요."
-	const val BONUS_NUMBER_MESSAGE = "보너스 번호를 입력해 주세요."
 	const val STAT_PREFIX = "당첨 통계\n---"
-	fun printBuy() {
-		println(BUY_MESSAGE)
+	
+	fun printError(errorMessage: String?) {
+		println(errorMessage)
 	}
 	
 	fun printReceipt(lottos: List<Lotto>) {
